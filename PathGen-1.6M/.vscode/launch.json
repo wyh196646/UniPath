@@ -1,0 +1,34 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: BACH Evaluation",
+            "type": "debugpy",
+            "request": "launch", 
+            "program": "${file}",
+            "cwd": "${workspaceFolder}",
+
+            "args": [
+                "--checkpoint_dir", "/data/yuhaowang/UniPath/stage1/final",
+                "--data_root", "/data/yuhaowang/pathology_evaluation/BACH/ICIAR2018_BACH_Challenge/BACH_photo",
+                "--csv_path", "/data/yuhaowang/pathology_evaluation/BACH/final_processed_microscopy_data.csv",
+                "--output_dir", "/data/yuhaowang/UniPath/eval/zero_shot/BACH",
+                "--batch_size", "64",
+                "--mixed_precision", "bf16",
+                "--save_predictions"
+            ],
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
+
+// # python clip_acc_BACH.py \
+// #   --checkpoint_dir /data/yuhaowang/UniPath/stage1/final \
+// #   --data_root /data/yuhaowang/pathology_evaluation/BACH/ICIAR2018_BACH_Challenge/BACH_photo \
+// #   --csv_path /data/yuhaowang/pathology_evaluation/BACH/final_processed_microscopy_data.csv \
+// #   --output_dir /data/yuhaowang/UniPath/eval/zero_shot/BACH \
+// #   --batch_size 64 --mixed_precision bf16 --save_predictions

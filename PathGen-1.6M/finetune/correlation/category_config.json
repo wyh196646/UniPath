@@ -1,0 +1,7 @@
+{
+  "label": "cancer_type",
+  "num_records": 1620876,
+  "num_categories": 23,
+  "soft_label_mode": "batch_text_embedding_self_similarity",
+  "category_supervision": "cross_entropy"
+}

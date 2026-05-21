@@ -1,0 +1,202 @@
+[
+  {
+    "wsi_id": "TCGA-AA-3844-01Z-00-DX1.bf88ce1f-0601-40c8-813e-4e3df51bd2f0",
+    "position": [
+      "35136",
+      "33344"
+    ],
+    "caption": "The colon tissue exhibits pleomorphism, hyperchromatic nuclei, and irregular glandular architecture, indicative of a neoplastic process. Stroma shows inflammatory infiltration and increased cellularity, suggesting a desmoplastic reaction. These characteristics potentially point to adenocarcinoma, requiring further clinical and molecular correlation for a definitive diagnosis.",
+    "file_id": "bffacf34-4942-496d-9c5d-d36294d80a9d",
+    "category": "TCGA-COAD"
+  },
+  {
+    "wsi_id": "TCGA-22-5474-01Z-00-DX1.8736FB24-7E65-4ACB-9325-382D7F864F62",
+    "position": [
+      "41024",
+      "35104"
+    ],
+    "caption": "The tissue image reveals dense cellular infiltration, suggesting inflammation, and cells with large, hyperchromatic nuclei and high nuclear-to-cytoplasmic ratios indicative of a neoplastic process. Pink, acellular material points to fibrosis or connective tissue. The disrupted architecture further supports a pathological condition, possibly cancer combined with fibrotic changes.",
+    "file_id": "4cff975b-adbe-4ecf-9be5-365c715e2305",
+    "category": "TCGA-LUSC"
+  },
+  {
+    "wsi_id": "TCGA-CM-4746-01Z-00-DX1.c83b9795-bf45-4100-9052-a7e485e0f770",
+    "position": [
+      "84672",
+      "36288"
+    ],
+    "caption": "The tissue section shows epithelial cells with pleomorphism, high nuclear-to-cytoplasmic ratios, hyperchromatic and irregular nuclei, and conspicuous nucleoli. Glandular structures are irregular and vary in size, indicating disrupted architecture. Scant stroma and desmoplastic reactions are present. These characteristics suggest a well-differentiated adenocarcinoma, indicating a malignant neoplastic process.",
+    "file_id": "ed7c20f8-e2a0-4a07-baaf-5002433d8c0c",
+    "category": "TCGA-COAD"
+  },
+  {
+    "wsi_id": "TCGA-55-8621-01Z-00-DX1.7C519007-D59D-432A-BF4D-23D14A1C8BB6",
+    "position": [
+      "13280",
+      "13056"
+    ],
+    "caption": "The lung tissue image displays myofibroblasts with elongated nuclei and eosinophilic cytoplasm, indicative of collagen-rich fibrosis. Epithelial cells, forming glandular structures, show cellular atypia. The architecture is disrupted by dense fibrotic areas and patchy cellular infiltration, suggesting an interstitial lung disease characterized by chronic fibrosis and inflammation. Hemorrhage or hemosiderin deposits are not evident.",
+    "file_id": "c362b1ce-0af7-43a4-80f5-43d849262abc",
+    "category": "TCGA-LUAD"
+  },
+  {
+    "wsi_id": "TCGA-AH-6547-01Z-00-DX1.73040c3e-8219-4d21-88f2-613218d32297",
+    "position": [
+      "5472",
+      "8320"
+    ],
+    "caption": "The tissue shows irregular, atypical glandular structures indicative of adenocarcinoma, with hyperchromatic nuclei, high nuclear-to-cytoplasmic ratio, and pleomorphism. Desmoplastic stroma and mitotic figures suggest high-grade dysplasia. These features confirm a diagnosis of malignant adenocarcinoma of the rectum, characterized by loss of normal glandular architecture and cellular disorganization.",
+    "file_id": "32abfee5-daea-4816-8c24-122dbf593aff",
+    "category": "TCGA-READ"
+  },
+  {
+    "wsi_id": "TCGA-BP-4770-01Z-00-DX1.d8a5f4f9-c07d-4465-823f-6c4b3759b4ad",
+    "position": [
+      "9792",
+      "7584"
+    ],
+    "caption": "The tissue section exhibits pleomorphism, hyperchromatic large nuclei, high nucleus-to-cytoplasm ratios, prominent nucleoli, and disorganized architecture. Densely packed cells with eosinophilic cytoplasm and scant stroma are observed, lacking normal kidney structures. These features suggest a neoplastic process, likely a carcinoma, indicating malignancy.",
+    "file_id": "9ae2309d-02ee-42cb-bfa8-5c81ac7ea947",
+    "category": "TCGA-KIRC"
+  },
+  {
+    "wsi_id": "TCGA-D8-A1JM-01Z-00-DX1.3CD15BC8-08B3-4BEE-9FD7-A8BEED33268E",
+    "position": [
+      "34336",
+      "69120"
+    ],
+    "caption": "The breast tissue image shows a duct with epithelial cells displaying pleomorphism and hyperchromatic nuclei, suggesting abnormality. Surrounding ducts are infiltrated by lymphocytes, indicating inflammation. The stroma is fibrous with increased cellularity, possibly reactive or neoplastic. Distortions in tissue architecture suggest potential inflammatory or neoplastic processes. Diagnosis requires further clinical correlation and testing.",
+    "file_id": "a7002593-8da9-4d5a-9b66-75a85f3ee466",
+    "category": "TCGA-BRCA"
+  },
+  {
+    "wsi_id": "TCGA-H9-A6BY-01Z-00-DX1.304BEB19-3F0A-4676-B077-A4650F5C84A5",
+    "position": [
+      "9312",
+      "15680"
+    ],
+    "caption": "The microscopic image of the prostate tissue exhibits closely packed cells with variable nuclear size, prominent nucleoli, and moderate cytoplasm. Disrupted architecture and active cellular features suggest a high turnover. Given the background of urinary obstruction and TURP, these findings are consistent with prostatic adenocarcinoma, pending further clinical and histopathological confirmation.",
+    "file_id": "b8c468ef-48ae-4abd-8590-2c25233c08a7",
+    "category": "TCGA-PRAD"
+  },
+  {
+    "wsi_id": "TCGA-CJ-6033-01Z-00-DX1.5DD2C8F4-50E1-47C3-B5D4-058AE04095DD",
+    "position": [
+      "88704",
+      "44960"
+    ],
+    "caption": "The renal tissue exhibits cells with eosinophilic cytoplasm and varying nuclear features, including hyperchromasia, suggesting cellular atypia. Tubular structures and an expanded interstitium, potentially indicating inflammation or fibrosis, are visible. Despite maintained architecture, these alterations point to a potential pathological process, though no significant necrosis or inflammatory infiltration is observed.",
+    "file_id": "4b2dd194-703b-4c2e-bcbd-39a0e7056834",
+    "category": "TCGA-KIRC"
+  },
+  {
+    "wsi_id": "TCGA-HT-8018-01Z-00-DX1.1C1BBFD4-8C4A-4A6F-8D64-70A4F41814AF",
+    "position": [
+      "12928",
+      "6976"
+    ],
+    "caption": "The brain tissue image shows a homogeneous neuropil, scattered neurons and glial cells, and eosinophilic, possibly inflamed blood vessels with perivascular cuffing. Darkly stained nuclei indicate a potential infiltrate of inflammatory cells. These findings suggest preserved tissue architecture with signs of inflammation, aligning with pathology such as encephalitis.",
+    "file_id": "fc0bea2d-902e-4736-8472-730036043c51",
+    "category": "TCGA-LGG"
+  },
+  {
+    "wsi_id": "TCGA-5C-AAPD-01Z-00-DX1.D64255FC-83A4-497E-AAFC-D8E92966D30A",
+    "position": [
+      "32064",
+      "9792"
+    ],
+    "caption": "The liver tissue exhibits hepatocyte ballooning degeneration with cellular swelling and multinucleation, eosinophilic intracytoplasmic inclusions, and disrupted architecture with compressed sinusoids. These findings suggest non-alcoholic steatohepatitis (NASH), characterized by inflammation and liver damage in non-alcohol consumers, indicated by significant alterations in liver cell morphology and structure.",
+    "file_id": "fd6c9f40-915f-4aa9-a45f-f2da9d1fdff3",
+    "category": "TCGA-LIHC"
+  },
+  {
+    "wsi_id": "TCGA-K4-A6MB-01Z-00-DX1.4A6009D3-05D9-4E8B-8EB2-4A52B5B6FED8",
+    "position": [
+      "16512",
+      "47104"
+    ],
+    "caption": "The tissue section displays smooth muscle cells with eosinophilic cytoplasm and elongated nuclei, arranged in bundles with some areas of less density, suggestive of variable cellularity. Collagenous extracellular matrix is evident. No signs of malignancy, like significant nuclear atypia or mitotic activity, are observed, indicating a benign smooth muscle tissue structure, possibly a benign smooth muscle tumor or a normal smooth muscle component of an organ.",
+    "file_id": "471a8da1-a4a0-4d44-9c73-4f64207f2eba",
+    "category": "TCGA-BLCA"
+  },
+  {
+    "wsi_id": "TCGA-MI-A75C-01Z-00-DX1.468BA4AC-A7CB-499C-B98D-C1BEF4AA8867",
+    "position": [
+      "46144",
+      "60960"
+    ],
+    "caption": "The liver tissue exhibits cellular and nuclear pleomorphism in hepatocytes, lipid droplets indicating steatosis, and disrupted architecture suggesting necrosis. Hyperchromatic, irregular nuclei suggest cellular stress or atypia. Congested or dilated sinusoidal spaces imply altered blood flow. These features suggest a pathological condition, potentially linked to metabolic disorders, inflammation, or infection. Exact diagnosis requires further investigation.",
+    "file_id": "14ce7873-9f8a-405d-8722-246f8e0d7b6b",
+    "category": "TCGA-LIHC"
+  },
+  {
+    "wsi_id": "TCGA-DD-AAC9-01Z-00-DX1.825DEDA1-1E85-4D59-80B6-21F15E9A388C",
+    "position": [
+      "77408",
+      "25344"
+    ],
+    "caption": "The tissue section likely represents a normal liver parenchyma, showing uniform eosinophilic cytoplasm and basophilic nuclei with potential sinusoidal spaces and supportive connective tissue. No overt pathological changes are evident from this image alone, but further examination and clinical correlation are necessary to rule out potential liver pathologies such as fibrosis, inflammation, or neoplasia.",
+    "file_id": "9de09ced-014b-4f45-94ac-ea84f350e705",
+    "category": "TCGA-LIHC"
+  },
+  {
+    "wsi_id": "TCGA-BH-A0B8-01Z-00-DX1.380ABAE9-EA83-4E9B-BFB2-6476A86C1ADD",
+    "position": [
+      "71840",
+      "66848"
+    ],
+    "caption": "The tissue image shows dense, wavy, eosinophilic collagen fibers in parallel arrangements with a herringbone pattern, typical of fibrocystic changes in the breast. It also includes lighter areas possibly representing cystic spaces or adipose tissue. No signs of malignancy are evident. These features suggest a benign fibrocystic condition, likely fibrocystic changes.",
+    "file_id": "c5fae5f6-db9a-4b48-87b9-e57190c8be3e",
+    "category": "TCGA-BRCA"
+  },
+  {
+    "wsi_id": "TCGA-BR-8360-01Z-00-DX1.5250b193-e906-4279-b8cf-aac8f37183be",
+    "position": [
+      "55296",
+      "43392"
+    ],
+    "caption": "The gastric tissue shows extensive damage, loss of mucosal architecture, and acute inflammation with necrosis and eosinophilic debris. Helicobacter pylori bacteria are evident in gastric pits. These findings suggest severe H. pylori-associated gastritis, likely linked to an ulcer, with inflammation and necrosis reflecting tissue damage in response to infection.",
+    "file_id": "35370123-f7da-477a-b0fd-48fecad5d748",
+    "category": "TCGA-STAD"
+  },
+  {
+    "wsi_id": "TCGA-CQ-A4C6-01Z-00-DX1.98BDE0C7-81D1-410C-A0AD-1CD98F7DFD87",
+    "position": [
+      "32928",
+      "8416"
+    ],
+    "caption": "The tissue section shows dense fibrous connective tissue with collagen fibers and spindle cells, suggestive of dermal or deeper layers. Adipose tissue with large adipocytes and occasional inflammatory cells or fibroblasts is also present. The morphology indicates a benign lesion, potentially a fibrous overgrowth or lipoma. Further testing is required for a definitive diagnosis.",
+    "file_id": "43638702-16c1-4f40-9b64-3606d43a8b34",
+    "category": "TCGA-HNSC"
+  },
+  {
+    "wsi_id": "TCGA-W4-A7U4-01Z-00-DX1.7A0B9621-BB43-4A5F-A28E-D97EF25C8714",
+    "position": [
+      "178656",
+      "32064"
+    ],
+    "caption": "The image depicts a highly variable cell population with hyperchromatic, anaplastic nuclei, prominent nucleoli, and inconsistent cytoplasm. The tissue shows disorganized architecture, lacking specific structures like glands, and minimal stroma. These features suggest a high-grade malignancy, likely a sarcoma or lymphoma, pending further clinical and immunohistochemical analysis for precise diagnosis.",
+    "file_id": "751a28bf-80cb-4b00-b714-c9050dd71ba4",
+    "category": "TCGA-TGCT"
+  },
+  {
+    "wsi_id": "TCGA-CH-5754-01Z-00-DX1.4dae6511-baa2-4472-b625-a41c9c95dec8",
+    "position": [
+      "46656",
+      "15744"
+    ],
+    "caption": "The prostate tissue exhibits normal morphology with variable cell sizes and shapes, pink to purple cytoplasm, and dark-stained nuclei. Prominent nucleoli indicate active protein synthesis. The structured glandular architecture with a single epithelial cell layer and clear luminal spaces suggests no malignancy. There's no cellular atypia, mitotic activity, or necrosis observed.",
+    "file_id": "ddb73a3f-2fbd-4a67-9e2c-38900164998c",
+    "category": "TCGA-PRAD"
+  },
+  {
+    "wsi_id": "TCGA-ZC-AAAH-01Z-00-DX1.71D7607F-555B-4208-AE17-28E71465423A",
+    "position": [
+      "56992",
+      "27168"
+    ],
+    "caption": "The microscopic image reveals a neoplastic tissue with high pleomorphism, hyperchromatic nuclei, and prominent nucleoli, set in scant stroma. Cells vary in size and shape, with moderate cytoplasm and disorganized architecture. The findings suggest a thymoma, indicated by the thymus origin and cellular characteristics.",
+    "file_id": "8941429e-5f49-41e6-a47f-b407ffb937fc",
+    "category": "TCGA-merge13"
+  }
+]
